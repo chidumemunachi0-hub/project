@@ -1,0 +1,511 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css">
+    <link rel="stylesheet" href="travel.css ">
+</head>
+<body>
+    <header>
+
+        <div id="menu-bar" class="fas fa-bars"></div>
+
+        <a href="#" class="logo"><span>T</span>ravel</a>
+
+        <nav class="navbar">
+            <a href="#home">home</a>
+            <a href="book.html">book</a>
+            <a href="#packages">packages</a>
+            <a href="#services">services</a>
+            <a href="#gallery">gallery</a>
+            <a href="#review">review</a>
+            <a href="#contact">contact</a>
+
+        </nav>
+        
+        <div class="icons">
+            <i class="fas fa-search" id="search-btn"></i>
+            <i class="fas fa-user" id="login-btn"></i>
+        </div>
+        <form action="" class="search-bar-container">
+            <input type="search" id="search-bar" placeholder="search here....">
+            <label for="search-bar" class="fas fa-search"></label>
+        </form>
+    </header>
+
+
+    <div class="login-form-container">
+        <i class="fas fa-times" id="form-close"></i>
+
+        <form action="">
+            <h3>Login</h3>
+            <input type="email" class="box" placeholder="enter your email address">
+            <input type="password" class="box" placeholder="enter your password">
+            <input type="submit" value="login now" class="btn">
+            <input type="checkbox" id="remember">
+            <label for="remember">remember me</label>
+            <p>forget password? <a href="#">click here</a></p>
+            <p>Don't have an account? <a href="register.html">Register now</a></p>
+
+        </form>
+    </div>
+
+
+    <section class="home" id="home">
+
+        <div class="content">
+            <h3>Adventure is worthwhile</h3>
+            <p>discover new places with us, adventure awaits</p>
+            <a href="#" id="btn">discover more</a>
+        </div>
+
+        <div class="controls">
+            <span class="vid-btn active" data-src="6_16_08_19.mp4"></span>
+            <span class="vid-btn" data-src="6_16_08_18.mp4"></span>
+            <span class="vid-btn" data-src="21528-318978038_medium.mp4"></span>
+            <span class="vid-btn" data-src="169249-840702546_medium.mp4"></span>
+            <span class="vid-btn" data-src="318654_medium.mp4"></span>
+        </div>
+
+        <div class="video-container">
+            <video src="6_16_08_19.mp4" id="video-slider" loop autoplay muted></video>
+        </div>
+    </section>
+
+
+    
+
+
+
+    <section class="packages" id="packages">
+       
+        <h1 class="heading">
+            <span>p</span>
+            <span>a</span>
+            <span>c</span>
+            <span>k</span>
+            <span>a</span>
+            <span>g</span>
+            <span>e</span>
+            <span>s</span>
+        </h1>
+        
+        <div class="box-container">
+            
+            <div class="box">
+                <img src="63c58addf7cf1bb26bf9e0aa69d7c05e.jpg" alt="">
+                <div class="content">
+                    <h3><i class="fas fa-map-marker-alt"></i> mumbai</h3>
+                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Veritatis, nam!</p>
+                    <div class="stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="far fa-star"></i>
+                    </div>
+                    <div class="price">$90.00 <span>$120.00</span></div>
+                    <a href="book.html" class="btn">book now</a>
+                </div>
+            </div>
+            
+            <div class="box">
+                <img src="50a5be14e4987efe7a74c0ee6151d055.jpg" alt="">
+                <div class="content">
+                    <h3><i class="fas fa-map-marker-alt"></i> sydney</h3>
+                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Veritatis, nam!</p>
+                    <div class="stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="far fa-star"></i>
+                    </div>
+                    <div class="price">$90.00 <span>$120.00</span></div>
+                    <a href="book.html" class="btn">book now</a>
+                </div>
+            </div>
+
+            <div class="box">
+                <img src="99d433726b15aee004c6ff19a01098db.jpg" alt="">
+                <div class="content">
+                    <h3><i class="fas fa-map-marker-alt"></i> hawaii</h3>
+                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Veritatis, nam!</p>
+                    <div class="stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="far fa-star"></i>
+                    </div>
+                    <div class="price">$90.00 <span>$120.00</span></div>
+                    <a href="book.html" class="btn">book now</a>
+                </div>
+            </div>
+
+            <div class="box">
+                <img src="3c1812ff102dcc1fcc2b9eed787ecfa0.jpg" alt="">
+                <div class="content">
+                    <h3><i class="fas fa-map-marker-alt"></i> paris</h3>
+                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Veritatis, nam!</p>
+                    <div class="stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="far fa-star"></i>
+                    </div>
+                    <div class="price">$90.00 <span>$120.00</span></div>
+                    <a href="book.html" class="btn">book now</a>
+                </div>
+            </div>
+            <div class="box">
+                <img src="2e57b56f87e27783cba53e36665c2553.jpg" alt="">
+                <div class="content">
+                    <h3><i class="fas fa-map-marker-alt"></i> tokyo</h3>
+                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Veritatis, nam!</p>
+                    <div class="stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="far fa-star"></i>
+                    </div>
+                    <div class="price">$90.00 <span>$120.00</span></div>
+                    <a href="book.html" class="btn">book now</a>
+                </div>
+            </div>
+
+            <div class="box">
+                <img src="892ecb329e0ece38e250f6cd140b11db.jpg" alt="">
+                <div class="content">
+                    <h3><i class="fas fa-map-marker-alt"></i> egypt</h3>
+                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Veritatis, nam!</p>
+                    <div class="stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="far fa-star"></i>
+                    </div>
+                    <div class="price">$90.00 <span>$120.00</span></div>
+                    <a href="book.html" class="btn">book now</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <section class="services" id="services">
+
+        <h1 class="heading">
+            <span>s</span>
+            <span>e</span>
+            <span>r</span>
+            <span>v</span>
+            <span>i</span>
+            <span>c</span>
+            <span>e</span>
+            <span>s</span>
+        </h1>
+
+        <div class="box-container">
+
+            <div class="box">
+                <i class="fas fa-hotel"></i>
+                <h3>affordable prices</h3>
+                <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. 
+                    Architecto facere delectus porro amet molestias quisquam distinctio at autem consectetur consequuntur.</p>
+            </div>
+
+            <div class="box">
+                <i class="fas fa-utensils"></i>
+                <h3>food and drinks</h3>
+                <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. 
+                    Architecto facere delectus porro amet molestias quisquam distinctio at autem consectetur consequuntur.</p>
+            </div>
+            <div class="box">
+                <i class="fas fa-bullhorn"></i>
+                <h3>safety guide</h3>
+                <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. 
+                    Architecto facere delectus porro amet molestias quisquam distinctio at autem consectetur consequuntur.</p>
+            </div>
+            <div class="box">
+                <i class="fas fa-globe-asia"></i>
+                <h3>around the world</h3>
+                <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. 
+                    Architecto facere delectus porro amet molestias quisquam distinctio at autem consectetur consequuntur.</p>
+            </div>
+            <div class="box">
+                <i class="fas fa-plane"></i>
+                <h3>fastest travel</h3>
+                <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. 
+                    Architecto facere delectus porro amet molestias quisquam distinctio at autem consectetur consequuntur.</p>
+            </div>
+            <div class="box">
+                <i class="fas fa-hiking"></i>
+                <h3>adventures</h3>
+                <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. 
+                    Architecto facere delectus porro amet molestias quisquam distinctio at autem consectetur consequuntur.</p>
+            </div>
+        </div>
+    </section>
+
+
+    <section class="gallery" id="gallery">
+        <h1 class="heading">
+            <span>g</span>
+            <span>a</span>
+            <span>l</span>
+            <span>l</span>
+            <span>e</span>
+            <span>r</span>
+            <span>y</span>
+        </h1>
+
+        <div class="box-container">
+
+            <div class="box">
+                <img src="055dcfed0cb9a0b7cdde66f251530055.jpg" alt="">
+                <div class="content">
+                    <h3>amazing places</h3>
+                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Nam, voluptatem!</p>
+                    <a href="#" id="btn">see more</a>
+                </div>
+            </div>
+            <div class="box">
+                <img src="4d81dc32f2b3c0661262957a29c28142.jpg" alt="">
+                <div class="content">
+                    <h3>amazing places</h3>
+                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Nam, voluptatem!</p>
+                    <a href="#" id="btn">see more</a>
+                </div>
+            </div>
+            <div class="box">
+                <img src="e3df2c2ff55a01d59d3e7cedab51dd69.jpg" alt="">
+                <div class="content">
+                    <h3>amazing places</h3>
+                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Nam, voluptatem!</p>
+                    <a href="#" id="btn">see more</a>
+                </div>
+            </div>
+            <div class="box">
+                <img src="588e9f1df539ec0510e5ac4fc27d1613.jpg" alt="">
+                <div class="content">
+                    <h3>amazing places</h3>
+                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Nam, voluptatem!</p>
+                    <a href="#" id="btn">see more</a>
+                </div>
+            </div>
+            <div class="box">
+                <img src="20a1c26b92cc99ca8317ec64bb516c3b.jpg" alt="">
+                <div class="content">
+                    <h3>amazing places</h3>
+                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Nam, voluptatem!</p>
+                    <a href="#" id="btn">see more</a>
+                </div>
+            </div>
+            <div class="box">
+                <img src="557d1325510cc6ffc5d4e0e717f37066.jpg" alt="">
+                <div class="content">
+                    <h3>amazing places</h3>
+                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Nam, voluptatem!</p>
+                    <a href="#" id="btn">see more</a>
+                </div>
+            </div>
+            <div class="box">
+                <img src="8235cea867da62c679f7f7603545c320.jpg" alt="">
+                <div class="content">
+                    <h3>amazing places</h3>
+                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Nam, voluptatem!</p>
+                    <a href="#" id="btn">see more</a>
+                </div>
+            </div>
+            <div class="box">
+                <img src="df5ad774dd0c5f059cbf579c0c789465.jpg" alt="">
+                <div class="content">
+                    <h3>amazing places</h3>
+                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Nam, voluptatem!</p>
+                    <a href="#" id="btn">see more</a>
+                </div>
+            </div>
+            <div class="box">
+                <img src="e387e27a6b0fac53aa7bc0ce8f0024d3.jpg" alt="">
+                <div class="content">
+                    <h3>amazing places</h3>
+                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Nam, voluptatem!</p>
+                    <a href="#" id="btn">see more</a>
+                </div>
+            </div>
+            
+        </div>
+    </section>
+
+
+    <section class="review" id="review">
+
+        <h1 class="heading">
+            <span>r</span>
+            <span>e</span>
+            <span>v</span>
+            <span>i</span>
+            <span>e</span>
+            <span>w</span>
+        </h1>
+        <div class="swiper mySwiper review-slider">
+
+            <div class="swiper-wrapper">
+
+                <div class="swiper-slide">
+                    <div class="box">
+                        <img src="605b9b86a82dd0147ed8aa612381326f.jpg" alt="">
+                        <h3>john doe</h3>
+                        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Ipsum eveniet, assumenda similique dolore sunt quaerat reiciendis explicabo animi ipsa nemo, reprehenderit odit nesciunt necessitatibus. Quo nesciunt quis laboriosam quibusdam obcaecati.</p>
+                        <div class="stars">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="far fa-star"></i>
+                        </div>
+                    </div>
+                    <div class="swiper-slide">
+                        <div class="box">
+                            <img src="6e56a81ca2b4cc3d25ac750581d5c6b5.jpg" alt="">
+                            <h3>john doe</h3>
+                            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Ipsum eveniet, assumenda similique dolore sunt quaerat reiciendis explicabo animi ipsa nemo, reprehenderit odit nesciunt necessitatibus. Quo nesciunt quis laboriosam quibusdam obcaecati.</p>
+                            <div class="stars">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="far fa-star"></i>
+                            </div>
+                        </div>
+                        <div class="swiper-slide">
+                            <div class="box">
+                                <img src="bf2194c0faa4f94b44ed8e4cdc1389f4.jpg" alt="">
+                                <h3>john doe</h3>
+                                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Ipsum eveniet, assumenda similique dolore sunt quaerat reiciendis explicabo animi ipsa nemo, reprehenderit odit nesciunt necessitatibus. Quo nesciunt quis laboriosam quibusdam obcaecati.</p>
+                                <div class="stars">
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="far fa-star"></i>
+                                </div>
+                            </div>
+                            <div class="swiper-slide">
+                                <div class="box">
+                                    <img src="998818c88c562213348721eb7836abce.jpg" alt="">
+                                    <h3>john doe</h3>
+                                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Ipsum eveniet, assumenda similique dolore sunt quaerat reiciendis explicabo animi ipsa nemo, reprehenderit odit nesciunt necessitatibus. Quo nesciunt quis laboriosam quibusdam obcaecati.</p>
+                                    <div class="stars">
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                        <i class="far fa-star"></i>
+                                    </div>
+                                </div>
+
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <section class="contact">
+
+        <h1 class="heading">
+            <span>c</span>
+            <span>o</span>
+            <span>n</span>
+            <span>t</span>
+            <span>a</span>
+            <span>c</span>
+            <span>t</span>
+        </h1>
+
+        <div class="row">
+
+            <div class="image">
+                <img src="7c64754724c03d17faca37c5d102f760.gif" alt="">
+            </div>
+
+            <form action="">
+                <div class="inputBox">
+                    <input type="text" placeholder="name">
+                    <input type="email" placeholder="email">
+                </div>
+                <div class="inputBox">
+                    <input type="number" placeholder="number">
+                    <input type="text" placeholder="subject">
+                </div>
+                <textarea placeholder="message" name="" id="" cols="30" rows="10"></textarea>
+                <input type="submit" id="btn" value="send message" onclick="feedback()">
+            </form>
+        </div>
+    </section>
+
+    <section class="footer">
+
+        <div class="box-container">
+
+            <div class="box">
+                <h3>about us</h3>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. In, labore. Nulla mollitia expedita est sequi earum quibusdam inventore, suscipit atque!</p>
+            </div>
+            <div class="box">
+                <h3>branch locations</h3>
+                <a href="#">india</a>
+                <a href="#">USA</a>
+                <a href="#">japan</a>
+                <a href="#">france</a>
+            </div>
+            <div class="box">
+                <h3>quick links</h3>
+                <a href="#">home</a>
+                <a href="#">book</a>
+                <a href="#">packages</a>
+                <a href="#">services</a>
+                <a href="#">gallery</a>
+                <a href="#">review</a>
+                <a href="#">contact</a>
+            </div>
+            <div class="box">
+                <h3>follow us</h3>
+                <a href="#">facebook</a>
+                <a href="#">instagram</a>
+                <a href="#">linkedin</a>
+                <a href="#">twitter</a>
+            </div>
+        </div>
+
+        <h1 class="credit">created by <span>muna</span> all rights reserved</h1>
+    </section>
+
+
+
+ 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <script src="travel.js"></script>
+</body>
+</html>
